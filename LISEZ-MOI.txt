@@ -1,0 +1,35 @@
+========================================================================
+             MOVE YOUR ALL — GUIDE D'UTILISATION ET D'ÉDITION
+             Projet Académique Master 2 STAPS Management du Sport
+========================================================================
+
+Bienvenue dans votre projet de site internet et dossier marketing MoveYourAll !
+
+1. STRUCTURE DU DOSSIER :
+-------------------------
+- index.html        : Page d'accueil dynamique avec visuel hero et chiffres clés.
+- apropos.html      : Page de présentation du projet et de l'équipe STAPS.
+- services.html     : Page présentant les 7 services avec filtre interactif.
+- tarifs.html       : Grille tarifaire et simulateur de calcul dynamique.
+- formulaire.html   : Page avec mention ANONYMAT & DEVOIR M2 STAPS et Google Forms.
+- informations.html : Dossier Marketing académique complet en 8 parties.
+- style.css         : Fichier de style CSS3 (charte graphique & animations).
+- script.js         : Fichier d'interactions JavaScript (filtres, accordéon, calculateur).
+- prompts.md        : Fichier Markdown synthétisant les 4 prompts IA et l'analyse critique.
+- images/           : Dossier contenant le logo et les illustrations générées par IA.
+
+2. COMMENT CONSULTER LE SITE ?
+------------------------------
+Double-cliquez simplement sur le fichier "index.html" pour l'ouvrir dans n'importe
+quel navigateur web (Google Chrome, Mozilla Firefox, Safari, Microsoft Edge).
+
+3. COMMENT MODIFIER LE CODE AVEC SUBLIME TEXT ?
+----------------------------------------------
+1. Ouvrez Sublime Text (ou VS Code).
+2. Faites Glisser-Déposer le dossier complet "MOVEYOURALL" dans Sublime Text.
+3. Modifiez les textes dans les fichiers .html ou les couleurs dans style.css.
+4. Enregistrez (Ctrl + S ou Cmd + S) et rafraîchissez votre navigateur (F5).
+
+========================================================================
+Merci d'utiliser MoveYourAll pour votre rendu d'examen Master 2 STAPS !
+========================================================================

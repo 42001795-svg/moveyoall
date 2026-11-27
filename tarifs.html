@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarifs & Formules — MoveYourAll | Projets M2 STAPS</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <div class="academic-bar">
+        <span>🎓 PROJET ACADÉMIQUE MASTER 2 STAPS — QUESTIONNAIRE 100% ANONYME</span>
+        <span class="badge-tag">Devoir M2</span>
+    </div>
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo-group">
+                <img src="images/logo.png" alt="MoveYourAll Logo" class="logo-img">
+                <span class="brand-name">MoveYour<span>All</span></span>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="index.html" >Accueil</a></li>
+                    <li><a href="apropos.html" >À Propos</a></li>
+                    <li><a href="services.html" >Nos Services</a></li>
+                    <li><a href="tarifs.html" class="active">Tarifs</a></li>
+                    <li><a href="formulaire.html" >Questionnaire M2</a></li>
+                    <li><a href="informations.html" >Dossier Marketing</a></li>
+                    <li><a href="formulaire.html" class="btn-cta">🔒 Participer (Anonyme)</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2>Des Tarifs Transparents & Adaptés aux Familles</h2>
+                <p>Choisissez la formule qui convient le mieux à votre emploi du temps et à votre budget.</p>
+            </div>
+
+            <div class="grid-3" style="align-items: center;">
+                <div class="card scroll-reveal">
+                    <h3>Formule Essentiel</h3>
+                    <p>Pour la reprise du sport en solo.</p>
+                    <div class="price-badge">39€ <span>/ mois</span></div>
+                    <ul style="list-style:none; line-height:2.2; margin-bottom:1.5rem; color: var(--text-muted);">
+                        <li>✓ Accès aux cours collectifs (2x/semaine)</li>
+                        <li>✓ Bilan de forme initial</li>
+                        <li>✓ Accès à l'application mobile</li>
+                        <li>✗ Garde d'enfants non incluse</li>
+                    </ul>
+                    <a href="formulaire.html" class="btn-secondary" style="display:block; text-align:center;">Donner votre avis</a>
+                </div>
+
+                <div class="card pricing-featured scroll-reveal">
+                    <div class="badge-tag" style="position:absolute; top:15px; right:15px;">Le plus populaire</div>
+                    <h3>Formule Famille Active</h3>
+                    <p>L'alliance parfaite entre sport et garde d'enfants.</p>
+                    <div class="price-badge">69€ <span>/ mois</span></div>
+                    <ul style="list-style:none; line-height:2.2; margin-bottom:1.5rem; color: var(--text-muted);">
+                        <li>✓ Accès illimité aux cours collectifs</li>
+                        <li>✓ <strong>Garde d'enfants incluse</strong> (2 créneaux/sem)</li>
+                        <li>✓ Suivi mensuel avec un coach STAPS</li>
+                        <li>✓ Espace récupération & relaxation</li>
+                    </ul>
+                    <a href="formulaire.html" class="btn-cta" style="display:block; text-align:center;">Participer à l'étude</a>
+                </div>
+
+                <div class="card scroll-reveal">
+                    <h3>Formule Premium Duo</h3>
+                    <p>Pour les couples et familles exigeantes.</p>
+                    <div class="price-badge">99€ <span>/ mois</span></div>
+                    <ul style="list-style:none; line-height:2.2; margin-bottom:1.5rem; color: var(--text-muted);">
+                        <li>✓ Accès complet pour 2 adultes</li>
+                        <li>✓ Garde d'enfants illimitée</li>
+                        <li>✓ Coaching individuel (1h/mois)</li>
+                        <li>✓ Bilan nutritionnel personnalisé</li>
+                    </ul>
+                    <a href="formulaire.html" class="btn-secondary" style="display:block; text-align:center;">Donner votre avis</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding" style="background: white;">
+        <div class="container" style="max-width: 700px;">
+            <div class="section-title">
+                <h2>🧮 Simulateur de Tarif Personnalisé</h2>
+                <p>Estimez le tarif ajusté à votre foyer en quelques clics.</p>
+            </div>
+
+            <div class="card" style="padding: 2.5rem;">
+                <div style="margin-bottom: 1.5rem;">
+                    <label style="font-weight:700; display:block; margin-bottom:0.5rem;">Nombre d'enfants à faire garder :</label>
+                    <select id="calc-children" style="width:100%; padding:0.8rem; border-radius:10px; border:1px solid var(--border-color); font-size:1rem;">
+                        <option value="0">Aucun enfant (Solo)</option>
+                        <option value="1">1 enfant</option>
+                        <option value="2">2 enfants ou plus</option>
+                    </select>
+                </div>
+
+                <div style="margin-bottom: 2rem;">
+                    <label style="font-weight:700; display:block; margin-bottom:0.5rem;">Fréquence d'entraînement souhaitée :</label>
+                    <select id="calc-freq" style="width:100%; padding:0.8rem; border-radius:10px; border:1px solid var(--border-color); font-size:1rem;">
+                        <option value="1">1 à 2 fois par semaine</option>
+                        <option value="2">3 à 4 fois par semaine</option>
+                        <option value="3">Accès illimité</option>
+                    </select>
+                </div>
+
+                <div style="text-align:center; background:#F8FAFC; padding:1.5rem; border-radius:12px; border:1px solid var(--border-color);">
+                    <p style="font-weight:600; color:var(--text-muted);">Estimation de votre abonnement :</p>
+                    <div id="calculated-price" style="font-size:2.5rem; font-weight:800; color:var(--primary-dark);">39€ / mois</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <div class="logo-group" style="margin-bottom: 1rem;">
+                    <img src="images/logo.png" alt="MoveYourAll Logo" class="logo-img">
+                    <span class="brand-name" style="color: white;">MoveYour<span style="color: var(--primary);">All</span></span>
+                </div>
+                <p>Concept innovant de coaching sportif et bien-être avec garderie intégrée. Développé dans le cadre du Master 2 STAPS Management du Sport.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="apropos.html">À Propos</a></li>
+                    <li><a href="services.html">Nos Services</a></li>
+                    <li><a href="tarifs.html">Tarifs & Formules</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Projet Académique</h4>
+                <ul>
+                    <li><a href="formulaire.html">Questionnaire Anonyme</a></li>
+                    <li><a href="informations.html">Dossier Marketing M2</a></li>
+                    <li><a href="prompts.md">Prompts & Synthèse IA</a></li>
+                    <li><a href="LISEZ-MOI.txt">Notice d'utilisation</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Cadre Légal & Éthique</h4>
+                <ul>
+                    <li>100% Anonymat garanti</li>
+                    <li>Usage Universitaire Exclusif</li>
+                    <li>Master 2 STAPS</li>
+                    <li>Conformité RGPD / CNIL</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 MoveYourAll — Projet d'études Master 2 STAPS. Tous droits réservés. Illustrations générées par IA.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+    
+</body>
+</html>
